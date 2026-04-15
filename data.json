@@ -1,0 +1,109 @@
+{
+  "furniture": [
+    {
+      "id": 1,
+      "title": "Кухня Oak Premium",
+      "price": 125000,
+      "material": "Дуб",
+      "category": "kitchen",
+      "description": "Ексклюзивна кухня з натурального дуба, ручна робота",
+      "images": [
+        "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800",
+        "https://images.unsplash.com/photo-1556909114-44e3e70034e2?w=800"
+      ],
+      "dimensions": "2400x600x850"
+    },
+    {
+      "id": 2,
+      "title": "Вітальня Walnut Classic",
+      "price": 189000,
+      "material": "Горіх",
+      "category": "living",
+      "description": "Елегантна меблева група з натурального горіха",
+      "images": [
+        "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=800",
+        "https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?w=800"
+      ],
+      "dimensions": "3200x500x450"
+    },
+    {
+      "id": 3,
+      "title": "Спальня Ash Luxe",
+      "price": 98000,
+      "material": "Ясен",
+      "category": "bedroom",
+      "description": "Комфортна спальня з натурального ясену, еко-матеріали",
+      "images": [
+        "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=800",
+        "https://images.unsplash.com/photo-1540518614846-7eded433c457?w=800"
+      ],
+      "dimensions": "1800x2000"
+    },
+    {
+      "id": 4,
+      "title": "Офісний стіл Executive",
+      "price": 76000,
+      "material": "Дуб",
+      "category": "office",
+      "description": "Преміум офісний стіл з масивного дуба",
+      "images": [
+        "https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?w=800",
+        "https://images.unsplash.com/photo-1593062096033-9a26b09da705?w=800"
+      ],
+      "dimensions": "1800x900x750"
+    },
+    {
+      "id": 5,
+      "title": "Витрина Oak Display",
+      "price": 67000,
+      "material": "Дуб",
+      "category": "living",
+      "description": "Сучасна витрина з підсвічуванням",
+      "images": [
+        "https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?w=800",
+        "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=800"
+      ],
+      "dimensions": "1200x400x2200"
+    },
+    {
+      "id": 6,
+      "title": "Кухонний кут Loft",
+      "price": 154000,
+      "material": "Горіх",
+      "category": "kitchen",
+      "description": "Кутова кухня у стилі лофт",
+      "images": [
+        "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800",
+        "https://images.unsplash.com/photo-1600489000022-c2086d79f1d3?w=800"
+      ],
+      "dimensions": "2800x2200"
+    }
+  ],
+  "contacts": [],
+  "materials": [
+    {
+      "id": 1,
+      "name": "Дуб",
+      "hardness": 85,
+      "durability": 90,
+      "color": "#A67B5B",
+      "description": "Надійний та стійкий, класичний вибір для меблів"
+    },
+    {
+      "id": 2,
+      "name": "Ясен",
+      "hardness": 72,
+      "durability": 82,
+      "color": "#D2B48C",
+      "description": "Легка текстура, високий рівень еластичності"
+    },
+    {
+      "id": 3,
+      "name": "Горіх",
+      "hardness": 92,
+      "durability": 95,
+      "color": "#5C4033",
+      "description": "Преміум матеріал, вишукані темні відтінки"
+    }
+  ]
+}
